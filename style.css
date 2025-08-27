@@ -1,0 +1,111 @@
+.home{
+    margin-left: 85%;
+    width: 50px;
+    color: white;
+}
+
+.main{
+    color: white;
+    font-size: 70px;
+    text-align: center;
+    padding-top: 10%;
+}
+body{
+    background-image:url('./pics/BGhomework.webp') ;
+    background-size: cover ;
+    background-repeat: no-repeat;
+    background-position: 50% 0;
+}
+.main > p {
+    margin-top: 12px;
+    margin-bottom: 0;
+}
+
+.p1{
+    color: white;
+    font-size: 12px;
+    text-align: center;
+    word-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 0px ;
+}
+
+.m2{
+    color: white;
+    width: 400px;
+    max-width: 500px;
+    margin: auto;
+    background-color: white;
+    height: 10px;
+    box-shadow: 4px 8px 8px black;
+}
+.b1{
+    width: 65%;
+    height: 10px;
+    background-color: skyblue;
+
+}
+.b2{
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    width: 380px;
+    margin: auto;
+    color: white;
+}
+.b3{
+    background-color: skyblue;
+    border: none;
+    padding: 5px 10px;
+    margin-top: 40px;
+    margin-inline:47% ;
+    width: 90px;
+}
+.l1{
+    display: flex;
+    justify-content: center;
+    padding-top: 20px;
+    gap: 10px;
+}
+.fa-facebook{
+    border-radius: 50%;
+    border: 1px solid white;
+    width: 25px;
+    height: 22px;
+    padding-top: 3px;
+    color: white;
+}
+.fa-twitter{
+    border-radius: 50%;
+    border: 1px solid white;
+    width: 25px;
+    height: 22px;
+    padding-top: 3px;
+    color: white;
+}
+.fa-linkedin-in{
+    border-radius: 50%;
+    border: 1px solid white;
+    width: 25px;
+    height: 22px;
+    padding-top: 3px;
+    color: white;
+}
+.fa-envelope{
+    border-radius: 50%;
+    border: 1px solid white;
+    width: 25px;
+    height: 22px;
+    padding-top: 3px;
+    color: white;
+}
+.l2{
+    position: absolute;
+    color: white;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    /* padding: 10px 0 ; */
+}
+
+
